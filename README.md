@@ -1,6 +1,6 @@
 # 🧮 Calcolatrice Swing
 
-Semplice applicazione desktop in **Java + Swing** realizzata come esercizio introduttivo alle interfacce grafiche, prima di sviluppare il gioco del Tris.
+Semplice applicazione desktop in **Java + Swing** realizzata come esercizio introduttivo alle interfacce grafiche.
 
 ## 📸 Screenshot
 <img width="379" height="167" alt="image" src="https://github.com/user-attachments/assets/f728c0d6-d04a-4126-b002-fb8e93a1b66a" />
