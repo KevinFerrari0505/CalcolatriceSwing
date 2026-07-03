@@ -40,6 +40,8 @@ CalcolatriceSwing/
 ```bash
 git clone https://github.com/KevinFerrari0505/CalcolatriceSwing.git
 cd CalcolatriceSwing
+.\gradlew build      # Windows
+./gradlew build      # Linux/macOS
 .\gradlew run        # Windows
 ./gradlew run         # Linux/macOS
 ```
