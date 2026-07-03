@@ -25,27 +25,27 @@ Semplice applicazione desktop in **Java + Swing** realizzata come esercizio intr
 
 ```
 CalcolatriceSwing/
-└── CalcolatriceSwing/
-    └── calcolatriceSwing/
-        ├── src/
-        │   └── main/
-        │       └── java/
-        │           ├── Main.java               # Entry point
-        │           └── CalcolatriceFrame.java  # Finestra principale (estende JFrame)
-        ├── build.gradle.kts
-        └── settings.gradle.kts
+├── src/
+│   └── main/
+│       └── java/
+│           ├── Main.java               # Entry point
+│           └── CalcolatriceFrame.java  # Finestra principale (estende JFrame)
+├── build.gradle.kts
+└── settings.gradle.kts
 ```
 
 ## 🚀 Come eseguire
 
-**Con Gradle:**
+**Con il Gradle Wrapper (consigliato, non serve Gradle installato):**
 ```bash
-cd CalcolatriceSwing/calcolatriceSwing
-gradle run
+git clone https://github.com/KevinFerrari0505/CalcolatriceSwing.git
+cd CalcolatriceSwing
+.\gradlew run        # Windows
+./gradlew run         # Linux/macOS
 ```
 
 **Con IntelliJ IDEA:**
-1. Apri la cartella `CalcolatriceSwing/calcolatriceSwing` come progetto
+1. Apri la cartella `CalcolatriceSwing` come progetto
 2. Tasto destro su `Main.java` → **Run 'Main'**
 
 ## 🧱 Concetti Swing utilizzati
@@ -63,10 +63,6 @@ gradle run
 
 - [Java Swing Docs — Oracle](https://docs.oracle.com/en/java/javase/25/docs/api/java.desktop/javax/swing/package-summary.html)
 - Slide del corso *Metodologie di Programmazione* — UNICAM A.A. 2025/2026
-
-## 📄 Licenza
-
-MIT — vedi [LICENSE](LICENSE).
 
 ## 👤 Autore
 
